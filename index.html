@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — CRO Lens: Product Page Auditor</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #5c5c5c;
+    --accent: #2563eb;
+    --border: #e5e7eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header {
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin: 0 0 8px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 40px;
+    margin-bottom: 12px;
+  }
+  p, li {
+    color: var(--text);
+    font-size: 1rem;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 0.95rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: #f9fafb;
+  }
+  .badge {
+    display: inline-block;
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Privacy Policy — CRO Lens: Product Page Auditor</h1>
+    <div class="meta">Last updated: July 2, 2026</div>
+  </header>
+
+  <span class="badge">No data leaves your browser</span>
+
+  <p>
+    CRO Lens: Product Page Auditor ("CRO Lens", "the Extension", "we") is a Chrome
+    extension that provides instant Conversion Rate Optimization (CRO) audits for
+    e-commerce product pages. This Privacy Policy explains what data the Extension
+    accesses, how it is processed, and what it does not do with your information.
+  </p>
+
+  <h2>1. Summary</h2>
+  <ul>
+    <li>CRO Lens does <strong>not require an account, login, or sign-up</strong>.</li>
+    <li>All page analysis is performed <strong>locally in your browser</strong> using a content script that reads the current tab's page structure (DOM).</li>
+    <li>We do <strong>not operate a backend server</strong> that receives your page content, URLs, or browsing activity.</li>
+    <li>We do <strong>not sell, rent, or share</strong> any data with third parties, because we do not collect any in the first place.</li>
+    <li>We do <strong>not use tracking, analytics, or advertising SDKs</strong> inside the Extension.</li>
+  </ul>
+
+  <h2>2. What the Extension Accesses, and Why</h2>
+  <table>
+    <tr>
+      <th>Permission</th>
+      <th>Purpose</th>
+      <th>Leaves your device?</th>
+    </tr>
+    <tr>
+      <td><code>activeTab</code> / <code>scripting</code></td>
+      <td>To read the visible product page's content (text, images metadata, layout elements such as price, CTA buttons, trust badges) so the Extension can run its CRO heuristics when you click the audit button.</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Host permissions (broad site access)</td>
+      <td>CRO Lens is designed to audit <em>any</em> e-commerce product page you choose to run it on — your own store or a competitor's — so it requests the ability to run its content script on any site you activate it on. It is not used to monitor sites in the background.</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td><code>storage</code></td>
+      <td>To save your Extension preferences/settings (e.g. audit display options) locally on your device using Chrome's local storage.</td>
+      <td>No</td>
+    </tr>
+  </table>
+
+  <h2>3. Data We Do Not Collect</h2>
+  <p>CRO Lens does not collect, transmit, or store on any server:</p>
+  <ul>
+    <li>Personally identifiable information (name, email, address, phone number)</li>
+    <li>Payment or financial information</li>
+    <li>Authentication credentials or account information</li>
+    <li>Browsing history across sites</li>
+    <li>Page content, screenshots, or URLs of the pages you audit</li>
+    <li>Any analytics or usage-tracking identifiers</li>
+  </ul>
+
+  <h2>4. How Audit Results Are Generated</h2>
+  <p>
+    When you click to run an audit, CRO Lens reads the current page's DOM directly in
+    your browser and evaluates it against a built-in set of CRO heuristics (product
+    clarity, pricing signals, trust elements, call-to-action effectiveness, page
+    structure, and persuasion triggers). The results are computed and displayed
+    entirely within your browser session and are not sent anywhere.
+  </p>
+
+  <h2>5. Local Storage</h2>
+  <p>
+    Any settings or preferences you configure are stored using Chrome's built-in
+    <code>storage</code> API on your own device. This data stays local to your
+    browser profile, is never transmitted to us or anyone else, and is removed if
+    you uninstall the Extension or clear its storage.
+  </p>
+
+  <h2>6. Third Parties</h2>
+  <p>
+    CRO Lens does not integrate with third-party analytics, advertising, or data
+    processing services. No data is shared with, sold to, or processed by any
+    third party.
+  </p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>
+    CRO Lens is a professional tool intended for e-commerce owners, marketers, and
+    UX professionals. It is not directed at children, and we do not knowingly
+    collect information from children.
+  </p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time if the Extension's
+    functionality changes (for example, if a future version adds an optional
+    cloud-processing feature). Any material change will be reflected on this page
+    with an updated "Last updated" date. We recommend checking this page
+    periodically.
+  </p>
+
+  <h2>9. Contact</h2>
+  <p>
+    If you have questions about this Privacy Policy or CRO Lens, you can reach us at:<br>
+    <strong>Website:</strong> <a href="https://faizazizan.com" target="_blank" rel="noopener">faizazizan.com</a>
+  </p>
+
+  <footer>
+    © 2026 CRO Lens: Product Page Auditor. This policy applies solely to the CRO Lens Chrome Extension.
+  </footer>
+
+</div>
+</body>
+</html>
